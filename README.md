@@ -60,7 +60,7 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 <tr>
 <td width="50%">
 
-### 🏆 [GoldHub](https://github.com/HojatJoshani/goldhub)
+### 🏆 GoldHub 🔒
 **SaaS for gold & jewelry stores** — the flagship.
 - 12 modules: Dashboard, POS, Inventory, CRM, Orders, Accounting, Reports, **AI Assistant**, Marketplace & more
 - **AI inside:** NL queries over business data, OCR invoice scanning, product image recognition
@@ -70,7 +70,7 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 </td>
 <td width="50%">
 
-### 🎼 [Arash Hosseini — Official Website](https://github.com/HojatJoshani/arashhosseini) · [live ↗](https://www.arash-hosseini.com)
+### 🎼 [Arash Hosseini — Official Website](https://www.arash-hosseini.com)
 **Official site for a composer & producer.**
 - Editorial minimal design, fully bilingual FA/EN with true RTL
 - Custom audio engine + persistent mini-player
@@ -82,7 +82,7 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 <tr>
 <td width="50%">
 
-### 🐧 [LinuxDoc](https://github.com/HojatJoshani/linuxdoc) · [live ↗](https://linuxdoc-jade.vercel.app)
+### 🐧 [LinuxDoc](https://linuxdoc-jade.vercel.app)
 **The largest Persian Linux documentation platform.**
 - 97 tutorials: Gentoo · Parrot OS · Kali Linux
 - Learning paths, online exams, verifiable certificates
@@ -159,10 +159,6 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=hojatjoshani&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&ring_color=34D399&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 
 <img height="170" src="https://streak-stats.demolab.com/?user=hojatjoshani&hide_border=true&background=0b1220&ring=22D3EE&fire=A78BFA&currStreakNum=E2E8F0&currStreakLabel=34D399&sideNums=E2E8F0&sideLabels=94A3B8&dates=8B9BB4" alt="Streak stats"/>
-
-<br>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hojatjoshani&layout=compact&hide_border=true&bg_color=0b1220&title_color=22D3EE&text_color=E2E8F0&langs_count=8" alt="Top languages"/>
 
 <br>
 
