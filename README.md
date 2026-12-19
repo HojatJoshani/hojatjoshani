@@ -21,17 +21,13 @@
 
 [![Open to work](https://img.shields.io/badge/🟢_OPEN_TO_WORK-Remote_·_Hybrid_·_Onsite-34D399?style=for-the-badge&labelColor=0b1220)](mailto:h.joshani@gmail.com?subject=Opportunity)
 [![Hire me](https://img.shields.io/badge/⭐_HIRE_ME-h.joshani@gmail.com-22D3EE?style=for-the-badge&labelColor=0b1220)](mailto:h.joshani@gmail.com?subject=Hiring)
-[![Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-arash--hosseini.com-a78bfa?style=for-the-badge&labelColor=0b1220)](https://www.arash-hosseini.com)
-
-<br>
-
-**English first · فارسی پایین‌تر** 🌐
+[![Portfolio](https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-ariadevgroup.ir-a78bfa?style=for-the-badge&labelColor=0b1220)](https://www.ariadevgroup.ir)
 
 </div>
 
 ---
 
-## 🎯 The 30-second version (for recruiters)
+## ⚡ At a Glance — Why Work With Me
 
 I build **AI-native web products that go live** — not demos, not prototypes. Four production platforms shipped: a multi-tenant gold-retail SaaS with an embedded AI assistant, the largest Persian Linux documentation platform, a healthcare management system, and a composer's official website with an automated email pipeline.
 
@@ -171,15 +167,6 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 
 <br>
 
-<!-- Contribution snake — auto-generated daily by GitHub Action -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" width="100%"/>
-</picture>
-
-<br>
-
 <img src="https://github-profile-trophy.vercel.app/?username=hojatjoshani&no-frame=true&no-bg=true&row=1&column=7&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0" alt="GitHub trophies"/>
 
 </div>
@@ -193,22 +180,6 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 **MBA — E-Commerce Management** 🎓 · *business strategy meets AI*
 
 Also the author of the **largest Persian Linux documentation platform** (Gentoo · Parrot OS · Kali) — deep systems knowledge under the AI stack.
-
-</div>
-
----
-
-## 🇮🇷 فارسی — نسخه‌ی کوتاه
-
-<div dir="rtl" align="right">
-
-**هوجات جوشنی — متخصص هوش مصنوعی و توسعه‌دهنده‌ی فول‌استک.**
-
-چهار پلتفرم پروداکشن تحویل داده‌ام: SaaS چند-مستأجری با دستیار هوشمند، بزرگ‌ترین پلتفرم مستندات لینوکس فارسی، سامانه‌ی مدیریت سلامت، و وب‌سایت رسمی یک آهنگساز با پایپ‌لاین ایمیل خودکار.
-
-چیزی که از همکاری با من می‌گیرید: تحویل سریع با کیفیت پروداکشن، هوش مصنوعی متصل به داده‌ی واقعی کسب‌وکار (نه چت‌بات تزئینی)، محصول دوزبانه با RTL واقعی، و مالکیت کامل استک — از UI تا دیپلوی.
-
-**برای فرصت‌های همکاری در ۲۰۲۷ در دسترس هستم:** [h.joshani@gmail.com](mailto:h.joshani@gmail.com?subject=فرصت-همکاری)
 
 </div>
 
