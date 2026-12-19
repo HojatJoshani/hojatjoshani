@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 240" width="1440" height="240" role="img" aria-label="Hojat Joshani — AI Engineer and Full-Stack Developer">
+  <defs>
+    <linearGradient id="aur" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="auv" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="gc" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gv" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="1260" cy="42" rx="330" ry="120" fill="url(#gc)"/>
+  <ellipse cx="150" cy="30" rx="300" ry="110" fill="url(#gv)"/>
+  <path d="M0,148 C240,96 480,176 720,134 C960,92 1200,166 1440,112 L1440,240 L0,240 Z" fill="url(#auv)" opacity="0.30"/>
+  <path d="M0,168 C260,126 520,196 780,154 C1040,112 1240,176 1440,144 L1440,240 L0,240 Z" fill="url(#aur)" opacity="0.48"/>
+  <path d="M0,196 C320,156 640,214 960,180 C1160,160 1300,196 1440,174 L1440,240 L0,240 Z" fill="url(#aur)" opacity="0.9"/>
+  <text x="720" y="86" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="52" font-weight="800" letter-spacing="12" fill="#0f172a">HOJAT JOSHANI</text>
+  <text x="720" y="116" text-anchor="middle" font-family="'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif" font-size="16" letter-spacing="6" fill="#5a6b85">AI ENGINEER · FULL-STACK DEVELOPER</text>
+</svg>
