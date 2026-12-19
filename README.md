@@ -6,7 +6,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venice&color=0:0b1220,45:22d3ee,100:a78bfa&height=160&section=header&fontSize=0" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/main/assets/header-dark.svg" />
+  <img src="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/main/assets/header-light.svg" alt="Hojat Joshani — AI Engineer & Full-Stack Developer" width="100%"/>
+</picture>
 
 <br>
 
@@ -215,5 +218,5 @@ Also the author of the **largest Persian Linux documentation platform** (Gentoo 
 </div>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=venice&color=0:A78BFA,55:22D3EE,100:0b1220&height=140&section=footer&fontSize=0" width="100%"/>
+<img src="https://raw.githubusercontent.com/HojatJoshani/hojatjoshani/main/assets/footer-wave.svg" alt="Aurora wave footer" width="100%"/>
 </div>
