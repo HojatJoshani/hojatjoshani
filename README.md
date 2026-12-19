@@ -161,11 +161,19 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hojatjoshani&layout=compact&hide_border=true&bg_color=0b1220&title_color=22D3EE&text_color=E2E8F0&langs_count=8" alt="Top languages"/>
 
-<img height="170" src="https://github-readme-activity-graph.vercel.app/graph?username=hojatjoshani&theme=react-dark&hide_border=true&bg_color=0b1220&color=22D3EE&line=A78BFA&point=34D399&area=true&area_color=1e293b" alt="Activity graph"/>
+<br>
+
+<img src="https://ghchart.rshah.org/22d3ee/hojatjoshani" alt="Contribution chart — every square is a day of shipping" width="100%"/>
 
 <br>
 
-<img src="https://github-profile-trophy.vercel.app/?username=hojatjoshani&no-frame=true&no-bg=true&row=1&column=7&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0" alt="GitHub trophies"/>
+**🏆 GitHub Achievements**
+
+<p>
+<img src="https://img.shields.io/badge/🦈_Pull_Shark-earned-A78BFA?style=flat-square&labelColor=0b1220" alt="Pull Shark"/>
+<img src="https://img.shields.io/badge/⚡_Quickdraw-earned-22D3EE?style=flat-square&labelColor=0b1220" alt="Quickdraw"/>
+<img src="https://img.shields.io/badge/🤠_YOLO-earned-34D399?style=flat-square&labelColor=0b1220" alt="YOLO"/>
+</p>
 
 </div>
 
