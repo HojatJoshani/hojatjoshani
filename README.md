@@ -11,9 +11,7 @@
 <br>
 
 <!-- Typing SVG -->
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=680&lines=AI+Specialist+%26+Full-Stack+Developer;LLM+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+AI-Native+Delivery;I+turn+AI+into+working+products;Open+to+opportunities+%E2%80%94+2027" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=680&lines=AI+Specialist+%26+Full-Stack+Developer;LLM+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+AI-Native+Delivery;I+turn+AI+into+working+products;Open+to+opportunities+%E2%80%94+2027" alt="Typing SVG"/>
 
 <br>
 
@@ -155,9 +153,9 @@ I build **AI-native web products that go live** — not demos, not prototypes. F
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=hojatjoshani&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&ring_color=34D399" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hojatjoshani&show_icons=true&hide_border=true&bg_color=0b1220&title_color=22D3EE&icon_color=A78BFA&text_color=E2E8F0&ring_color=34D399&include_all_commits=true&count_private=true" alt="GitHub stats"/>
 
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=hojatjoshani&hide_border=true&background=0b1220&ring=22D3EE&fire=A78BFA&currStreakLabel=34D399&sideLabels=8B9BB4&dates=8B9BB4" alt="Streak stats"/>
+<img height="170" src="https://streak-stats.demolab.com/?user=hojatjoshani&hide_border=true&background=0b1220&ring=22D3EE&fire=A78BFA&currStreakNum=E2E8F0&currStreakLabel=34D399&sideNums=E2E8F0&sideLabels=94A3B8&dates=8B9BB4" alt="Streak stats"/>
 
 <br>
 
